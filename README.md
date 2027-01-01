@@ -6,7 +6,7 @@
 
 ![Duration](https://img.shields.io/badge/Duration-45%20Days-orange)
 ![Timeline](https://img.shields.io/badge/1%20Jan%20→%2014%20Feb-2027-blue)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus)
+![Language](https://img.shields.io/badge/Language-Java-ED8B00?logo=openjdk&logoColor=white)
 ![Progress](https://img.shields.io/badge/Progress-0%2F45%20days-brightgreen)
 
 [Official Challenge](https://takeuforward.org/commit-45) · [Progress](#-progress-tracker) · [Structure](#-repository-structure)
@@ -30,13 +30,13 @@ This repository holds my day-wise solutions for **Commit45**, the 45-day DSA cha
 
 ```text
 .
-├── Day-01/
-│   ├── 01-problem-name.cpp
-│   ├── 02-problem-name.cpp
+├── Day - 01/
+│   ├── ProblemName.java
+│   ├── AnotherProblem.java
 │   └── notes.md
-├── Day-02/
+├── Day - 02/
 ├── ...
-├── Day-45/
+├── Day - 45/
 └── README.md
 ```
 
@@ -46,57 +46,57 @@ This repository holds my day-wise solutions for **Commit45**, the 45-day DSA cha
 
 | Day | Date | Solutions | Topic | Problems solved | Status |
 |:---:|:-----|:----------|:------|:---------------:|:------:|
-| 01 | 01 Jan, Fri | [Day-01](./Day-01/) |  |  | ⬜ |
-| 02 | 02 Jan, Sat | [Day-02](./Day-02/) |  |  | ⬜ |
-| 03 | 03 Jan, Sun | [Day-03](./Day-03/) |  |  | ⬜ |
-| 04 | 04 Jan, Mon | [Day-04](./Day-04/) |  |  | ⬜ |
-| 05 | 05 Jan, Tue | [Day-05](./Day-05/) |  |  | ⬜ |
-| 06 | 06 Jan, Wed | [Day-06](./Day-06/) |  |  | ⬜ |
-| 07 | 07 Jan, Thu | [Day-07](./Day-07/) |  |  | ⬜ |
-| 08 | 08 Jan, Fri | [Day-08](./Day-08/) |  |  | ⬜ |
-| 09 | 09 Jan, Sat | [Day-09](./Day-09/) |  |  | ⬜ |
-| 10 | 10 Jan, Sun | [Day-10](./Day-10/) |  |  | ⬜ |
-| 11 | 11 Jan, Mon | [Day-11](./Day-11/) |  |  | ⬜ |
-| 12 | 12 Jan, Tue | [Day-12](./Day-12/) |  |  | ⬜ |
-| 13 | 13 Jan, Wed | [Day-13](./Day-13/) |  |  | ⬜ |
-| 14 | 14 Jan, Thu | [Day-14](./Day-14/) |  |  | ⬜ |
-| 15 | 15 Jan, Fri | [Day-15](./Day-15/) |  |  | ⬜ |
-| 16 | 16 Jan, Sat | [Day-16](./Day-16/) |  |  | ⬜ |
-| 17 | 17 Jan, Sun | [Day-17](./Day-17/) |  |  | ⬜ |
-| 18 | 18 Jan, Mon | [Day-18](./Day-18/) |  |  | ⬜ |
-| 19 | 19 Jan, Tue | [Day-19](./Day-19/) |  |  | ⬜ |
-| 20 | 20 Jan, Wed | [Day-20](./Day-20/) |  |  | ⬜ |
-| 21 | 21 Jan, Thu | [Day-21](./Day-21/) |  |  | ⬜ |
-| 22 | 22 Jan, Fri | [Day-22](./Day-22/) |  |  | ⬜ |
-| 23 | 23 Jan, Sat | [Day-23](./Day-23/) |  |  | ⬜ |
-| 24 | 24 Jan, Sun | [Day-24](./Day-24/) |  |  | ⬜ |
-| 25 | 25 Jan, Mon | [Day-25](./Day-25/) |  |  | ⬜ |
-| 26 | 26 Jan, Tue | [Day-26](./Day-26/) |  |  | ⬜ |
-| 27 | 27 Jan, Wed | [Day-27](./Day-27/) |  |  | ⬜ |
-| 28 | 28 Jan, Thu | [Day-28](./Day-28/) |  |  | ⬜ |
-| 29 | 29 Jan, Fri | [Day-29](./Day-29/) |  |  | ⬜ |
-| 30 | 30 Jan, Sat | [Day-30](./Day-30/) |  |  | ⬜ |
-| 31 | 31 Jan, Sun | [Day-31](./Day-31/) |  |  | ⬜ |
-| 32 | 01 Feb, Mon | [Day-32](./Day-32/) |  |  | ⬜ |
-| 33 | 02 Feb, Tue | [Day-33](./Day-33/) |  |  | ⬜ |
-| 34 | 03 Feb, Wed | [Day-34](./Day-34/) |  |  | ⬜ |
-| 35 | 04 Feb, Thu | [Day-35](./Day-35/) |  |  | ⬜ |
-| 36 | 05 Feb, Fri | [Day-36](./Day-36/) |  |  | ⬜ |
-| 37 | 06 Feb, Sat | [Day-37](./Day-37/) |  |  | ⬜ |
-| 38 | 07 Feb, Sun | [Day-38](./Day-38/) |  |  | ⬜ |
-| 39 | 08 Feb, Mon | [Day-39](./Day-39/) |  |  | ⬜ |
-| 40 | 09 Feb, Tue | [Day-40](./Day-40/) |  |  | ⬜ |
-| 41 | 10 Feb, Wed | [Day-41](./Day-41/) |  |  | ⬜ |
-| 42 | 11 Feb, Thu | [Day-42](./Day-42/) |  |  | ⬜ |
-| 43 | 12 Feb, Fri | [Day-43](./Day-43/) |  |  | ⬜ |
-| 44 | 13 Feb, Sat | [Day-44](./Day-44/) |  |  | ⬜ |
-| 45 | 14 Feb, Sun | [Day-45](./Day-45/) |  |  | ⬜ |
+| 01 | 01 Jan, Fri | [Day - 01](./Day%20-%2001/) |  |  | ⬜ |
+| 02 | 02 Jan, Sat | [Day - 02](./Day%20-%2002/) |  |  | ⬜ |
+| 03 | 03 Jan, Sun | [Day - 03](./Day%20-%2003/) |  |  | ⬜ |
+| 04 | 04 Jan, Mon | [Day - 04](./Day%20-%2004/) |  |  | ⬜ |
+| 05 | 05 Jan, Tue | [Day - 05](./Day%20-%2005/) |  |  | ⬜ |
+| 06 | 06 Jan, Wed | [Day - 06](./Day%20-%2006/) |  |  | ⬜ |
+| 07 | 07 Jan, Thu | [Day - 07](./Day%20-%2007/) |  |  | ⬜ |
+| 08 | 08 Jan, Fri | [Day - 08](./Day%20-%2008/) |  |  | ⬜ |
+| 09 | 09 Jan, Sat | [Day - 09](./Day%20-%2009/) |  |  | ⬜ |
+| 10 | 10 Jan, Sun | [Day - 10](./Day%20-%2010/) |  |  | ⬜ |
+| 11 | 11 Jan, Mon | [Day - 11](./Day%20-%2011/) |  |  | ⬜ |
+| 12 | 12 Jan, Tue | [Day - 12](./Day%20-%2012/) |  |  | ⬜ |
+| 13 | 13 Jan, Wed | [Day - 13](./Day%20-%2013/) |  |  | ⬜ |
+| 14 | 14 Jan, Thu | [Day - 14](./Day%20-%2014/) |  |  | ⬜ |
+| 15 | 15 Jan, Fri | [Day - 15](./Day%20-%2015/) |  |  | ⬜ |
+| 16 | 16 Jan, Sat | [Day - 16](./Day%20-%2016/) |  |  | ⬜ |
+| 17 | 17 Jan, Sun | [Day - 17](./Day%20-%2017/) |  |  | ⬜ |
+| 18 | 18 Jan, Mon | [Day - 18](./Day%20-%2018/) |  |  | ⬜ |
+| 19 | 19 Jan, Tue | [Day - 19](./Day%20-%2019/) |  |  | ⬜ |
+| 20 | 20 Jan, Wed | [Day - 20](./Day%20-%2020/) |  |  | ⬜ |
+| 21 | 21 Jan, Thu | [Day - 21](./Day%20-%2021/) |  |  | ⬜ |
+| 22 | 22 Jan, Fri | [Day - 22](./Day%20-%2022/) |  |  | ⬜ |
+| 23 | 23 Jan, Sat | [Day - 23](./Day%20-%2023/) |  |  | ⬜ |
+| 24 | 24 Jan, Sun | [Day - 24](./Day%20-%2024/) |  |  | ⬜ |
+| 25 | 25 Jan, Mon | [Day - 25](./Day%20-%2025/) |  |  | ⬜ |
+| 26 | 26 Jan, Tue | [Day - 26](./Day%20-%2026/) |  |  | ⬜ |
+| 27 | 27 Jan, Wed | [Day - 27](./Day%20-%2027/) |  |  | ⬜ |
+| 28 | 28 Jan, Thu | [Day - 28](./Day%20-%2028/) |  |  | ⬜ |
+| 29 | 29 Jan, Fri | [Day - 29](./Day%20-%2029/) |  |  | ⬜ |
+| 30 | 30 Jan, Sat | [Day - 30](./Day%20-%2030/) |  |  | ⬜ |
+| 31 | 31 Jan, Sun | [Day - 31](./Day%20-%2031/) |  |  | ⬜ |
+| 32 | 01 Feb, Mon | [Day - 32](./Day%20-%2032/) |  |  | ⬜ |
+| 33 | 02 Feb, Tue | [Day - 33](./Day%20-%2033/) |  |  | ⬜ |
+| 34 | 03 Feb, Wed | [Day - 34](./Day%20-%2034/) |  |  | ⬜ |
+| 35 | 04 Feb, Thu | [Day - 35](./Day%20-%2035/) |  |  | ⬜ |
+| 36 | 05 Feb, Fri | [Day - 36](./Day%20-%2036/) |  |  | ⬜ |
+| 37 | 06 Feb, Sat | [Day - 37](./Day%20-%2037/) |  |  | ⬜ |
+| 38 | 07 Feb, Sun | [Day - 38](./Day%20-%2038/) |  |  | ⬜ |
+| 39 | 08 Feb, Mon | [Day - 39](./Day%20-%2039/) |  |  | ⬜ |
+| 40 | 09 Feb, Tue | [Day - 40](./Day%20-%2040/) |  |  | ⬜ |
+| 41 | 10 Feb, Wed | [Day - 41](./Day%20-%2041/) |  |  | ⬜ |
+| 42 | 11 Feb, Thu | [Day - 42](./Day%20-%2042/) |  |  | ⬜ |
+| 43 | 12 Feb, Fri | [Day - 43](./Day%20-%2043/) |  |  | ⬜ |
+| 44 | 13 Feb, Sat | [Day - 44](./Day%20-%2044/) |  |  | ⬜ |
+| 45 | 14 Feb, Sun | [Day - 45](./Day%20-%2045/) |  |  | ⬜ |
 
 ## 🧩 Solution Template
 
 Every solution starts with this header:
 
-```cpp
+```java
 /*
  * Day        : 01
  * Problem    : <name>
@@ -107,13 +107,20 @@ Every solution starts with this header:
  * Optimal     : <idea>  | Time O(?) | Space O(?)
  * Key insight : <one line to remember during revision>
  */
+
+public class ProblemName {
+    public static void main(String[] args) {
+        // solution and test cases
+    }
+}
 ```
 
 ## ⚙️ Run Locally
 
 ```bash
-g++ -std=c++17 -O2 Day-01/01-problem-name.cpp -o solution
-./solution
+cd "Day - 01"
+javac ProblemName.java
+java ProblemName
 ```
 
 ## 🏆 Challenge Scoring

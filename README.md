@@ -7,7 +7,7 @@
 ![Duration](https://img.shields.io/badge/Duration-45%20Days-orange)
 ![Timeline](https://img.shields.io/badge/1%20Jan%20→%2014%20Feb-2027-blue)
 ![Language](https://img.shields.io/badge/Language-Java-ED8B00?logo=openjdk&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-1%2F45%20days-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-2%2F45%20days-brightgreen)
 
 [Official Challenge](https://takeuforward.org/commit-45) · [Progress](#-progress-tracker) · [Structure](#-repository-structure)
 
@@ -46,8 +46,8 @@ This repository holds my day-wise solutions for **Commit45**, the 45-day DSA cha
 
 | Day | Date | Solutions | Topic | Problems solved | Status |
 |:---:|:-----|:----------|:------|:---------------:|:------:|
-| 01 | 01 Jan, Fri | [Day - 01](./Day%20-%2001/) |  | 4 | ✅ |
-| 02 | 02 Jan, Sat | [Day - 02](./Day%20-%2002/) |  |  | ⬜ |
+| 01 | 01 Jan, Fri | [Day - 01](./Day%20-%2001/) |  | 5 | ✅ |
+| 02 | 02 Jan, Sat | [Day - 02](./Day%20-%2002/) |  | 2 | ✅ |
 | 03 | 03 Jan, Sun | [Day - 03](./Day%20-%2003/) |  |  | ⬜ |
 | 04 | 04 Jan, Mon | [Day - 04](./Day%20-%2004/) |  |  | ⬜ |
 | 05 | 05 Jan, Tue | [Day - 05](./Day%20-%2005/) |  |  | ⬜ |

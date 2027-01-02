@@ -47,7 +47,7 @@ This repository holds my day-wise solutions for **Commit45**, the 45-day DSA cha
 | Day | Date | Solutions | Topic | Problems solved | Status |
 |:---:|:-----|:----------|:------|:---------------:|:------:|
 | 01 | 01 Jan, Fri | [Day - 01](./Day%20-%2001/) |  | 5 | ✅ |
-| 02 | 02 Jan, Sat | [Day - 02](./Day%20-%2002/) |  | 2 | ✅ |
+| 02 | 02 Jan, Sat | [Day - 02](./Day%20-%2002/) |  | 6 | ✅ |
 | 03 | 03 Jan, Sun | [Day - 03](./Day%20-%2003/) |  |  | ⬜ |
 | 04 | 04 Jan, Mon | [Day - 04](./Day%20-%2004/) |  |  | ⬜ |
 | 05 | 05 Jan, Tue | [Day - 05](./Day%20-%2005/) |  |  | ⬜ |

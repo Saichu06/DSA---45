@@ -6,15 +6,17 @@ public class dutchFlag {
         int right = n - 1;
         while (mid <= right) {
             // 0
-            if (nums[mid] == 0) {
-                swap(nums, left, mid);
-                left++;
-                mid++;
-            } else if (nums[mid] == 1) {
-                mid++;
-            } else {
-                swap(nums, right, mid);
-                right--;
+            switch (nums[mid]) {
+                case 0 -> {
+                    swap(nums, left, mid);
+                    left++;
+                    mid++;
+                }
+                case 1 -> mid++;
+                default -> {
+                    swap(nums, right, mid);
+                    right--;
+                }
             }
         }
     }

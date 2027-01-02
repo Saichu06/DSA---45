@@ -1,4 +1,4 @@
-public class nextPermutation {
+public class nextPermutationQ {
     public void nextPermutation(int[] nums) {
         int n = nums.length;
         int i = n - 2;

@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class threeSum {
+public class threeSumQ {
     public List<List<Integer>> threeSum(int[] nums) {
         Arrays.sort(nums);
         List<List<Integer>> ans = new ArrayList<>();

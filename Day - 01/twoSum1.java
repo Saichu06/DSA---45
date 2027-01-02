@@ -1,6 +1,6 @@
 import java.util.*;
 
-class twoSum {
+class twoSum1 {
     public int[] twoSum(int[] nums, int target) {
         HashMap<Integer, Integer> map = new HashMap<>();
         int num1 = -1;
